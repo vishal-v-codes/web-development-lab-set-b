@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Online Event Registration</title><link rel="stylesheet" href="styles.css"></head>
+<body><main><header><p class="eyebrow">College event · Registration</p><h1>TechConnect 2027</h1><p>Register for a student coding, innovation and technology showcase.</p></header>
+<section class="panel"><h2>Participant details</h2><form id="registration">
+<label for="name">Full name</label><input type="text" id="name" name="name" autocomplete="name" required>
+<label for="email">Email address</label><input type="email" id="email" name="email" autocomplete="email" required>
+<label for="phone">Phone number (10 digits)</label><input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" inputmode="numeric" autocomplete="tel-national" required>
+<label for="dob">Date of birth</label><input type="date" id="dob" name="dob" required>
+<label for="category">Event category</label><select id="category" name="category" required><option value="">Select a category</option><option>Coding challenge</option><option>Project showcase</option><option>Technical quiz</option></select>
+<label><input type="checkbox" name="terms" required> I accept the event terms and agree to follow venue rules.</label>
+<div class="actions"><button type="submit">Submit</button><button class="secondary" type="reset">Reset</button></div>
+<p id="status" class="status" role="status"></p><p><small>Lab demonstration. Entries are validated in this browser and are not sent to a server.</small></p></form></section><footer><a href="index.html">Back to practicals</a></footer></main>
+<script>
+const form = document.getElementById('registration');
+const status = document.getElementById('status');
+const dob = document.getElementById('dob');
+const today = new Date();
+dob.max = `${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`;
+form.addEventListener('submit', function (event) {
+  event.preventDefault();
+  status.textContent = 'Registration validated successfully for ' + document.getElementById('name').value + '.';
+});
+form.addEventListener('reset', function () { status.textContent = ''; });
+form.addEventListener('input', function () { status.textContent = ''; });
+</script></body></html>

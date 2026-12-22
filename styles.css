@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.6 system-ui, sans-serif; color: #19332d; background: #f1f5ef; }
+main { width: min(100% - 32px, 1000px); margin: 40px auto; }
+header { background: #183e37; color: white; border-radius: 16px; padding: 32px; margin-bottom: 24px; }
+h1, h2 { line-height: 1.2; margin: 0 0 12px; }
+.eyebrow, small { font-size: .8rem; letter-spacing: .06em; font-weight: 700; text-transform: uppercase; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.card, .panel { display: block; background: white; border: 1px solid #c9d8ca; border-radius: 12px; margin: 0; padding: 24px; }
+a.card { color: inherit; text-decoration: none; transition: background .15s, border-color .15s; }
+a.card:hover, a.card:focus-visible { background: #e1efde; border-color: #397a55; }
+section.card:hover { border-color: #397a55; }
+a { color: #185b42; }
+label { display: block; font-weight: 600; margin: 14px 0 4px; }
+input:not([type=checkbox]), select { width: 100%; padding: 10px; border: 1px solid #9baeaa; border-radius: 6px; font: inherit; background: white; }
+button, .button { border: 0; background: #24684a; color: #fff; font: inherit; padding: 10px 18px; border-radius: 6px; cursor: pointer; text-decoration: none; }
+button:hover, .button:hover { background: #174a34; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #da920c; outline-offset: 2px; }
+.secondary { background: #526962; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+form { max-width: 620px; }
+.status { min-height: 1.7em; font-weight: 600; }
+footer { margin: 24px 0; }
+@media (max-width: 720px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } header { padding: 24px; } }
+@media (max-width: 480px) { .grid { grid-template-columns: 1fr; } main { margin: 24px auto; } }
