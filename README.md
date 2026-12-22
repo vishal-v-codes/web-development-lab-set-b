@@ -1,6 +1,6 @@
 # Web Development Laboratory — Set B
 
-Vishal Sinha · Rungta International Skills University, Bhilai
+Vishal Sinha · ERP RU-26-02597 · Rungta International Skills University, Bhilai
 
 Course code: RU-100-01-00002-V2
 
